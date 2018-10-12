@@ -13,14 +13,13 @@
 **Configuration and Logging**
 
 * [Overview](Configuration-Overview) (All files)
+* [[Bridging Guide]]
 * Configuration Files
   * [[dxlbroker.conf.defaults]]
   * [[dxlconsole.config]]
 * Policy Files
   * [[brokerstate.policy]]
   * [[topicauth.policy]]
-
-* [[Bridging Guide]]
 
 **Internal Documentation**
 
