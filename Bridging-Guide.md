@@ -51,7 +51,7 @@ brokers use to have been created from the same certificate authority.
 
 ## Establish the Bridging Configuration
 
-The steps below involve modifying the configuration files on the two brokers
+The steps below involve modifying the configuration and policy files on the two brokers
 to establish a bridge to one another.
 
    1. In a text editor, open the `dxlbroker.conf.defaults` file in the `config`
