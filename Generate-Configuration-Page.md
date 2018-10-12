@@ -2,9 +2,8 @@ The "Generate Configuration" page is used to generate:
 
 * A "Client Configuration" bundle that contains the files necessary for an
   OpenDXL Client to connect to the OpenDXL Broker.
-* A "Broker Keystore" bundle that contains the keystore files to be used
-  for another broker which will be connected (bridged) to the current
-  broker.
+* A "Broker Keystore" bundle that contains the keystore files necessary to provision another
+  broker that will be a part of this fabric.
 
 Select the type of bundle to generate from the "Configuration Type" dropdown.
 
@@ -35,8 +34,8 @@ to the OpenDXL Broker.
 When `Broker Keystore` is selected in the `Configuration Type` dropdown and
 the `Generate` button is pressed, a broker keystore bundle named
 `opendxlbrokerkeystore.zip` will be generated and downloaded. The bundle
-contains the keystore files to be used for another broker which will be
-connected (bridged) to the current broker.
+contains the keystore files necessary to provision another
+broker that will be a part of this fabric.
 
 | File   | Description |
 | -------|-------------|
