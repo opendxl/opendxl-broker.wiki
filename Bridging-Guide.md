@@ -65,7 +65,8 @@ to establish a bridge to one another.
       brokerId=broker1
       ```
 
-      > Note: The value that you select will be used when specifying broker
+      > ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **NOTE:**
+      The value that you select will be used when specifying broker
       bridging configuration in a later step.
 
    1. In a text editor, open the `dxlbroker.conf.defaults` file in the `config`
