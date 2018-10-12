@@ -1,5 +1,3 @@
-# Step By Step Bridging
-
 This page contains a step-by-step guide for connecting (bridging) two OpenDXL
 Brokers to one another.
 
