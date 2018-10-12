@@ -19,7 +19,8 @@
 * Policy Files
   * [[brokerstate.policy]]
   * [[topicauth.policy]]
-* [[Step by Step Bridging]]
+
+* [[Bridging Guide]]
 
 **Internal Documentation**
 
