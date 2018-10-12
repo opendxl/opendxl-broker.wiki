@@ -30,6 +30,6 @@
 * [Overview](Console-Overview)
 * [[Login Page]]
 * [[Fabric Monitor Page]]
-* [Generate Configuration Page](Generate Client Configuration Page)
+* [Generate Configuration Page](Generate-Client-Configuration-Page)
 * [[Broker Details Page]]
 
