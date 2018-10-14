@@ -58,7 +58,7 @@ The example below describes a fabric that is comprised of 5 distinct brokers. Th
 }
 ```
 
-A crude textual drawing of the fabric above is show below:
+A crude textual drawing of the fabric above is shown below:
 
 ```
   (RootHub[broker1, broker2])
