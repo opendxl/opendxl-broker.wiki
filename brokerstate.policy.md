@@ -78,6 +78,8 @@ The broker state policy file is comprised of two arrays (one for describing `hub
 |-------|-------------|
 | id | A unique identifier for the hub. |
 | parentId | (optional) The identifier of the hub or broker for this hub to connect (bridge) to. If blank, the hub will not initiate an outgoing bridge connection (only incoming bridge connections are possible). |
+| primaryBroker | (optional) The identifier of a broker that is a member of this hub. |
+| secondaryBroker | (optional) The identifier of a broker that is a member of this hub. |
 | serviceZone | (optional) The name of the service zone that is established at this hub. If not specified, a service zone will not be established at this hub. |
 
 ### Broker Fields
