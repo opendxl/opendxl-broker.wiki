@@ -30,6 +30,7 @@
 * [Overview](Console-Overview)
 * [[Login Page]]
 * [[Fabric Monitor Page]]
+* [[Fabric Topology Page]]
 * [Generate Configuration Page](Generate-Configuration-Page)
 * [[Broker Details Page]]
 
