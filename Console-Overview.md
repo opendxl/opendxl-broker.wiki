@@ -13,6 +13,7 @@ See the following Wiki pages for details on the console:
 
 * [[Login Page]]
 * [[Fabric Monitor Page]]
+* [[Fabric Topology Page]]
 * [[Generate Configuration Page]]
 * [[Broker Details Page]]
 
